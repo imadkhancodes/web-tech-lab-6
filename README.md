@@ -32,10 +32,3 @@ Weather data is fetched using the **OpenWeather API**.
 ## Author
 
 Imad Khan
-
-If you want, I can also give:
-
-* **better professional GitHub README**
-* **screenshots section**
-* **project folder structure**
-  so your **GitHub project looks professional for university**.
