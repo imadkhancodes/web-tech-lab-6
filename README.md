@@ -1,5 +1,3 @@
-Here is a **simple short README for your Weather App project** on GitHub.
-
 # Weather App 🌦️
 
 ## Project Description
